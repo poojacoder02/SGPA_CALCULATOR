@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>sgpa-calculator</title>
+  </head>
+<style>
+    
+    div{
+        font-size: 15px;
+        margin-left: 15px;
+        text-align: center;
+    }
+    .title{
+        
+         background-color: black;
+         
+         justify-content: center;
+         align-items: center;
+        width:50%;
+        color:white;
+        margin-left: 25%;
+        
+    }
+</style>
+  <body style="background-color:rgb(238, 245, 242)">
+    <div class="title"><h1 >SGPA CALCULATOR</h1></div>
+    
+<div>
+    <p>Enter maths marks:</p>
+    <input type="number" id="maths" label="MATHS"><br>
+  <p>Enter oops marks:</p>
+    <input type="number" id="oops" label="OOPS"><br>
+  <p>Enter ds marks:</p>
+    
+    
+    <input type="number" id="ds" label="DS"><br>
+      <p>Enter ca marks:</p>
+    <input type="number" id="ca" label="CA"><br>
+      <p>Enter de marks:</p>
+    <input type="number" id="de"><br>
+
+    <p>Enter strw marks:</p>
+    <input type="number" id="strw" label="STRW"><br>
+
+    <p>Enter TRCS 201 marks:</p>
+    <input type="number" id="trc" label="TRCS 201">
+    </div><br><br>
+
+
+    <div style="margin-left: 2%;"><button style="padding:10px;" onclick="calculateSum()">calculate sgpa</button></div>
+
+    <p id="hello"></p>
+    <p id="sgpa" style="font-size:20px;text-align:center"></p>
+    <p id="m"></p>
+
+    <script src="sgpa.js"></script>
+  </body>
+</html>
