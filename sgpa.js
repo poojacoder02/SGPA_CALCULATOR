@@ -133,7 +133,7 @@ let gp_ds=gradepoint(ds);
 let gp_ca=gp_mc(ca);
 let gp_de=gradepoint(de);
 let gp_strw=strw_trc(strw); 
-let gp_trc=strw_trc(trc);
+let gp_trc=gp_mc(trc);
 maths=gp_maths*4;
 oops=gp_oops*4;
 ds=gp_ds*6;
@@ -149,4 +149,5 @@ trc=gp_trc*1;
   /* document.getElementById('hello').innerHTML=sum; */
   let sgpa=sum/24;
   document.getElementById('sgpa').innerHTML="sgpa is "+ sgpa;
+
 }
